@@ -207,3 +207,5 @@ Distributed under the GNU V3 License. See `LICENSE.txt` for more information.
 [Bootstrap-url]: https://getbootstrap.com
 [JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
 [JQuery-url]: https://jquery.com 
+## Download
+Grab an artifact from GitHub actions if you wanna download it.
